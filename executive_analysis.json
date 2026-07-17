@@ -1,0 +1,104 @@
+{
+  "executive_summary": "Over the reporting period (Jan-May 2026), the B2B sales engine generated INR 4.09 Cr in total revenue from 24,068 leads across 4 regions. A total of 958 deals were closed from 5,425 demo calls, yielding a global lead-to-deal conversion rate of 3.98%. Total marketing investment stood at INR 99.45 L, resulting in a Cost Per Acquisition of INR 10,381 and a marketing ROI of 311.5%. The South region led revenue generation, while Google Search emerged as the highest-converting lead source at 4.4% conversion.",
+  "kpis": [
+    {
+      "metric": "Total Revenue",
+      "value": "INR 4.09 Cr",
+      "business_meaning": "Aggregate closed revenue across all 958 deals over 150 reporting days."
+    },
+    {
+      "metric": "Total Leads Generated",
+      "value": "24,068",
+      "business_meaning": "Total inbound and outbound leads captured across all sources and regions."
+    },
+    {
+      "metric": "Total Marketing Spend",
+      "value": "INR 99.45 L",
+      "business_meaning": "Cumulative investment across all marketing channels during the period."
+    },
+    {
+      "metric": "Cost Per Lead (CPL)",
+      "value": "INR 413",
+      "business_meaning": "Average cost to generate one lead (Total Spend / Total Leads)."
+    },
+    {
+      "metric": "Conversion Rate (Lead-to-Deal)",
+      "value": "3.98%",
+      "business_meaning": "Percentage of leads that converted to closed deals (958 / 24,068)."
+    },
+    {
+      "metric": "Cost Per Acquisition (CPA)",
+      "value": "INR 10,381",
+      "business_meaning": "Average marketing cost to acquire one paying customer (Total Spend / Total Deals)."
+    },
+    {
+      "metric": "Average Deal Value",
+      "value": "INR 42,715",
+      "business_meaning": "Mean revenue per closed deal, reflecting pricing and deal size."
+    },
+    {
+      "metric": "Marketing ROI",
+      "value": "311.5%",
+      "business_meaning": "Return on marketing investment ((Revenue - Spend) / Spend * 100)."
+    },
+    {
+      "metric": "Demo-to-Deal Rate",
+      "value": "17.66%",
+      "business_meaning": "Sales effectiveness: 958 deals from 5,425 demos."
+    }
+  ],
+  "positive_trends": [
+    "Strong lead volume: 24,068 leads over 150 days (avg 160/day), indicating healthy top-of-funnel activity.",
+    "South region leads revenue at INR 1.43 Cr, presenting a scalable blueprint for other regions.",
+    "Google Search achieves the highest conversion rate at 4.4%, validating channel-specific ROI."
+  ],
+  "risks": [
+    "West region underperforms at INR 74.82 L total revenue -- requires pipeline diagnosis.",
+    "CPA of INR 10,381 against average deal value of INR 42,715 leaves thin margins if deal values decline.",
+    "Lead-to-demo conversion stands at 22.5% -- a significant portion of leads are not progressing to demos, indicating potential lead quality or SDR capacity issues."
+  ],
+  "recommendations": [
+    "Double down on Google Search: reallocate 15-20% of budget from lower-performing sources to capitalize on its 4.4% conversion rate.",
+    "Launch a West region task force: conduct pipeline audits and deploy region-specific campaigns to close the revenue gap.",
+    "Implement lead scoring to improve the 22.5% lead-to-demo rate -- target a 5pp improvement to unlock ~212 additional deals."
+  ],
+  "slide_outline": [
+    {
+      "slide_no": 1,
+      "title": "Executive Summary",
+      "key_takeaway": "INR 4.09 Cr revenue | 958 deals | 3.98% conversion | 311.5% ROI",
+      "visual_layout_suggestion": "Hero scorecard strip across the top (4 KPI tiles), followed by a 3-sentence narrative block. Use dark gradient background with accent-colored metric values."
+    },
+    {
+      "slide_no": 2,
+      "title": "Core KPIs Dashboard",
+      "key_takeaway": "CPL: INR 413 | CPA: INR 10,381 | Avg Deal: INR 42,715",
+      "visual_layout_suggestion": "2x3 grid of KPI scorecards with sparkline indicators. Each card shows metric name, value, and contextual meaning. Use consistent color coding (green = healthy, amber = watch, red = alert)."
+    },
+    {
+      "slide_no": 3,
+      "title": "Positive Trends & Growth Drivers",
+      "key_takeaway": "South region and Google Search are primary growth engines.",
+      "visual_layout_suggestion": "Left: Grouped bar chart (Revenue by Lead Source). Right: Donut chart (Leads by Region). Bottom: 3 bullet-point callout cards with trend narratives."
+    },
+    {
+      "slide_no": 4,
+      "title": "Risks & Red Flags",
+      "key_takeaway": "West underperformance and thin CPA-to-deal-value margins require immediate attention.",
+      "visual_layout_suggestion": "Traffic light risk matrix (3 rows). Each row: risk title | severity indicator | supporting data point. Use red/amber visual coding against a dark card background."
+    },
+    {
+      "slide_no": 5,
+      "title": "Strategic Action Plan",
+      "key_takeaway": "3 prioritized actions: Channel reallocation, Regional task force, Lead scoring implementation.",
+      "visual_layout_suggestion": "Numbered action cards (1-2-3 layout) with owner/timeline placeholders. Each card has an icon, action title, expected impact, and priority tag. Footer: 30/60/90-day milestone bar."
+    }
+  ],
+  "limitations": [
+    "Dataset is synthetically generated for engineering spike purposes; production deployment requires real CRM/marketing platform data integration.",
+    "Revenue figures use randomized per-deal variance (INR 35K-50K) and may not reflect actual pricing tiers or discount structures.",
+    "Time period covers 150 sequential days (Jan-May 2026); seasonal effects and Q3/Q4 patterns are not captured.",
+    "No attribution modeling applied -- leads are assigned a single source; multi-touch attribution may change channel performance rankings.",
+    "Sales Hours Spent is randomly generated and not correlated with deal complexity or region-specific effort."
+  ]
+}
